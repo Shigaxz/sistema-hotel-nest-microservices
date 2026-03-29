@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/sistema-hotel/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/sistema-hotel/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/sistema-hotel",
+  "projects": {
+    "bookings-service": {
+      "type": "application",
+      "root": "apps/bookings-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/bookings-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/bookings-service/tsconfig.app.json"
+      }
+    },
+    "payments-service": {
+      "type": "application",
+      "root": "apps/payments-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/payments-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/payments-service/tsconfig.app.json"
+      }
+    },
+    "rooms-service": {
+      "type": "application",
+      "root": "apps/rooms-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/rooms-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/rooms-service/tsconfig.app.json"
+      }
+    },
+    "sistema-hotel": {
+      "type": "application",
+      "root": "apps/sistema-hotel",
+      "entryFile": "main",
+      "sourceRoot": "apps/sistema-hotel/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/sistema-hotel/tsconfig.app.json"
+      }
+    },
+    "users-service": {
+      "type": "application",
+      "root": "apps/users-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/users-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/users-service/tsconfig.app.json"
+      }
+    }
+  }
+}
